@@ -1,0 +1,16 @@
+job_title,category,min_egp_month,median_egp_month,max_egp_month,assumed_annual_growth_pct,growth_rationale,data_label
+Data Analyst,Data & AI,12000,20000,35000,14,High demand for data skills; remote/global competition pushes pay up,Estimate - Cairo formal private sector ranges from public salary guides 2025-26
+BI Analyst,Data & AI,14000,24000,45000,14,Same demand drivers as data analysis plus BI tooling scarcity,Estimate - public salary guides 2025-26
+AI / ML Engineer,Data & AI,18000,35000,75000,17,Scarcest skill set; global remote market sets the ceiling,Estimate - public salary guides 2025-26
+Software Engineer,Technology,15000,30000,80000,15,Strong local + remote demand; wide range by company type,Estimate - Paylab/guide ranges 2025-26
+Graphic Designer,Design & Media,8000,15000,30000,10,Steady demand; freelance competition caps growth,Estimate - public salary guides
+Accountant,Finance,7000,13000,28000,10,Stable demand; automation slows junior pay growth,Estimate - public salary guides
+Financial Analyst,Finance,12000,22000,45000,12,Banking/fintech demand above general accounting,Estimate - public salary guides
+HR Specialist,Business,9000,16000,30000,10,Grows roughly with formal-sector wages,Estimate - public salary guides
+Sales Representative,Business,7000,14000,35000,11,Base + commission; top performers far above median,Estimate - public salary guides (incl. typical commission)
+Teacher (private school),Education,6000,10000,25000,9,Private/international schools pay far above public schools,Estimate - public salary guides
+Doctor (private sector),Healthcare,15000,28000,60000,12,Private practice premium; public-sector pay much lower,Estimate - Paylab/guide ranges
+Pharmacist,Healthcare,8000,14000,28000,10,Pharma industry pays above community pharmacy,Estimate - public salary guides
+Nurse,Healthcare,8000,14000,28000,10,Private hospitals + Gulf demand pressure,Estimate - public salary guides
+Civil Engineer,Engineering,10000,20000,50000,11,Construction cycles drive demand,Estimate - public salary guides
+Customer Support (English),Business,10000,18000,30000,11,Outsourcing/BPO growth; English premium,Estimate - public salary guides

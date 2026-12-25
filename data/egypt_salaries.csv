@@ -1,0 +1,27 @@
+year,min_wage_public_egp_month,min_wage_private_egp_month,avg_wage_capmas_egp_month,inflation_pct,cpi_index_2000_100,usd_egp_avg,min_wage_real_2025_egp,min_wage_usd,source_notes
+2000,35,,,2.7,100.0,3.47,553,10.1,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2001,35,,,2.3,102.3,3.97,541,8.8,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2002,35,,,2.7,105.1,4.5,527,7.8,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2003,35,,,4.5,109.8,5.85,504,6.0,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2004,35,,,11.3,122.2,6.2,453,5.6,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2005,35,,,4.9,128.2,5.78,432,6.1,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2006,35,,,7.6,137.9,5.73,401,6.1,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2007,35,,,9.3,150.8,5.64,367,6.2,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2008,35,,,18.3,178.3,5.43,310,6.4,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2009,35,,,11.8,199.4,5.54,278,6.3,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2010,400,,,11.3,221.9,5.62,2850,71.2,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2011,700,,,10.1,244.3,5.93,4531,118.0,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2012,700,,,7.1,261.7,6.06,4230,115.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2013,700,,,9.5,286.5,6.87,3864,101.9,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2014,1200,,,10.1,315.5,7.08,6014,169.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2015,1200,,,10.4,348.3,7.69,5448,156.0,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2016,1200,,,13.8,396.3,10.03,4788,119.6,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2017,1200,,,29.5,513.3,17.78,3697,67.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2018,1200,,,14.4,587.2,17.77,3232,67.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2019,2000,,,9.2,641.2,16.77,4932,119.3,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2020,2000,,,5.0,673.3,15.76,4697,126.9,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2021,2400,,,5.2,708.3,15.64,5358,153.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2022,3000,2400,4284,13.9,806.7,19.16,5881,156.6,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2023,4000,3000,5005,33.9,1080.2,30.63,5856,130.6,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2024,6000,6000,6336,28.3,1385.9,45.3,6846,132.5,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
+2025,7000,7000,,14.1,1581.3,49.23,7000,142.2,ILO/National Wages Council anchors; CAPMAS avg 2022-24 only; World Bank CPI & FX
